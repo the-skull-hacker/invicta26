@@ -1,0 +1,17 @@
+{
+  "name": "INVICTA'26 Championship",
+  "short_name": "INVICTA'26",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1829",
+  "theme_color": "#0d1829",
+  "icons": [
+    {
+      "src": "https://drive.google.com/thumbnail?id=15UjZyAzbowVy5jcv0oQD2UzRn-HhXtrg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
